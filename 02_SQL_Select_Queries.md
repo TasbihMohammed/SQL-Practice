@@ -1,6 +1,5 @@
 # SQL SELECT Queries
 
-> Notes from the **Data with Baraa** SQL course – Lesson 1: SQL Select Queries.
 > Database used: `MyDatabase` (tables: `customers`, `orders`).
 
 ---
